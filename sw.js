@@ -1,7 +1,7 @@
 /* Калита (Kalita) service worker: makes the app work offline.
    Strategy: serve from cache instantly, refresh the cache in the background
    (so a new version appears on the next launch). */
-const CACHE = 'kalita-shell-v33'; // bump when the data shape changes: the whole app is then replaced at once, never half old
+const CACHE = 'kalita-shell-v34'; // bump when the data shape changes: the whole app is then replaced at once, never half old
 const SHELL = [
   './',
   'index.html',
